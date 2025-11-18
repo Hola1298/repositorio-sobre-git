@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumen de Git</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #24292e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            width: 85%;
+            margin: 25px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        pre {
+            background: #2d2d2d;
+            color: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        footer {
+            background: #24292e;
+            text-align: center;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Resumen de Git</h1>
+        <p>Sistema de control de versiones distribuido</p>
+    </header>
+
+    <section>
+        <h2>¿Qué es Git?</h2>
+        <p>
+            Git es un sistema de control de versiones que permite rastrear cambios
+            y coordinar el trabajo entre varios desarrolladores dentro de un proyecto.
+            Es fundamental en el desarrollo moderno gracias a su flexibilidad,
+            seguridad y capacidad de colaboración.
+        </p>
+    </section>
+
+    <section>
+        <h2>Importancia de Git</h2>
+        <ul>
+            <li>Permite colaboración simultánea sin conflictos.</li>
+            <li>Guarda un historial completo de cambios.</li>
+            <li>Facilita trabajar con ramas (branches).</li>
+            <li>Cada copia del repositorio actúa como respaldo.</li>
+            <li>Es el estándar actual en la industria del software.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Comandos básicos de Git</h2>
+
+        <h3>Inicializar un repositorio</h3>
+        <pre>git init</pre>
+
+        <h3>Clonar un repositorio</h3>
+        <pre>git clone https://github.com/usuario/repositorio.git</pre>
+
+        <h3>Ver el estado del repositorio</h3>
+        <pre>git status</pre>
+
+        <h3>Agregar archivos</h3>
+        <pre>git add archivo.txt
+git add .</pre>
+
+        <h3>Hacer un commit</h3>
+        <pre>git commit -m "Descripción del cambio"</pre>
+
+        <h3>Subir cambios al repositorio remoto</h3>
+        <pre>git push origin main</pre>
+
+        <h3>Traer cambios del remoto</h3>
+        <pre>git pull</pre>
+
+        <h3>Trabajar con ramas</h3>
+        <pre>git branch
+git branch nueva-rama</pre>
+
+        <h3>Cambiar de rama</h3>
+        <pre>git checkout nueva-rama</pre>
+
+        <h3>Unir una rama a la actual</h3>
+        <pre>git merge nueva-rama</pre>
+    </section>
+
+    <footer>
+        <p>© 2025 Resumen de Git – Página creada por ChatGPT</p>
+    </footer>
+
+</body>
+</html>
